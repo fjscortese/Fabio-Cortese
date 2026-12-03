@@ -113,6 +113,36 @@ window.DASHBOARDS = [
     ]
   },
   {
+    categoria: "analise",
+    emTodos: true,
+    tag: "Análise de Dados & IA",
+    botao: "Clique para ver o resumo do case",
+    titulo: "Histórico de Vendas: do Descritivo ao Prescritivo",
+    resumo: "Case de e-commerce no Google Sheets com as quatro etapas da análise de dados, sobre 4.000 registros de pedidos (jan/2017 a ago/2018). Descritiva: 7 categorias concentram 53,9% dos pedidos e São Paulo responde por 70,3% dos vendedores. Diagnóstica: pedidos caem 21,62% em jun/2018 junto com os clientes. Preditiva: 1.420 pedidos previstos de set a dez/2018, com pico em novembro. Prescritiva: clientes é a alavanca que mais move os pedidos, seguida do mix de produtos.",
+    galeria: [1,2,3,4,5,6,7,8,9,10].map(n => "assets/case-historico/pagina-" + n + ".jpg"),
+    pedido: { texto: "Solicitar documentação completa", email: "fjscortese@gmail.com", assunto: "Documentação completa: Histórico de Vendas" },
+    capa: "assets/projetos/historico-capa.png",
+    prints: [
+      { src: "assets/projetos/historico-visao.png", alt: "Análise diagnóstica: crescimento percentual mensal de pedidos e clientes em 2018" },
+      { src: "assets/projetos/historico-detalhe.png", alt: "Análise preditiva: pedidos reais e previsão de setembro a dezembro de 2018" }
+    ]
+  },
+  {
+    categoria: "analise",
+    emTodos: true,
+    tag: "Análise de Dados & IA",
+    botao: "Clique para ver o resumo do case",
+    titulo: "Aroma Café: do Descritivo ao Prescritivo",
+    resumo: "Case de uma rede de 3 cafeterias (149.116 transações, jan a jun/2023) no Google Sheets, com as quatro etapas da análise de dados. Descritiva: o faturamento dobrou (+103,8%) e 45,8% se concentra entre 7h e 10h. Diagnóstica: o crescimento é de volume, já que as transações explicam 100,3% do aumento, e ticket, preço e mix ficaram estáveis. Preditiva: julho previsto em cerca de R$ 191 mil. Prescritiva: o tempo é a única variável significativa, e preço e mix devem ser validados com teste A/B.",
+    galeria: [1,2,3,4,5,6,7,8,9,10,11,12].map(n => "assets/case-aroma/pagina-" + n + ".jpg"),
+    pedido: { texto: "Solicitar documentação completa", email: "fjscortese@gmail.com", assunto: "Documentação completa: Aroma Café" },
+    capa: "assets/projetos/aroma-capa.png",
+    prints: [
+      { src: "assets/projetos/aroma-visao.png", alt: "Análise diagnóstica: cascata do faturamento, com o volume de transações explicando o crescimento" },
+      { src: "assets/projetos/aroma-detalhe.png", alt: "Análise preditiva: faturamento semanal real e previsão até julho de 2023" }
+    ]
+  },
+  {
     categoria: "ml",
     emTodos: true,
     calculadora: true,
